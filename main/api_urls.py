@@ -11,4 +11,7 @@ urlpatterns = [
     path("educations/", api_views.education_list, name="education-list"),
     path("educations/<str:project_id>/", api_views.education_detail, name="education-detail"),
     path("educations/<str:project_id>/star/", api_views.education_star, name="education-star"),
+    path("auth/login/", api_views.api_login, name="auth-login"),
+    path("auth/logout/", api_views.api_logout, name="auth-logout"),
+    path("auth/register/", api_views.api_register, name="auth-register"),
 ]
